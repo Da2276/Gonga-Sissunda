@@ -1,0 +1,6 @@
+{
+  "name": "GS Gestão de Dados & Software",
+  "description": "Website institucional e plataforma de simulação de soluções para a GS Gestão de Dados & Software, especializada em engenharia de software, business intelligence e analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
